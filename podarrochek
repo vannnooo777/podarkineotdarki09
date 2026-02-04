@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>PodarkiNeOtdarki — идеи подарков</title>
+
+  <meta name="description" content="Подбор подарков, которые радуют, а не отдарки">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎁 PodarkiNeOtdarki</h1>
+  <p>Подбор подарков, которые действительно нравятся</p>
+</header>
+
+<section class="cards">
+  <div class="card">
+    <h3>🎂 День рождения</h3>
+    <p>Для друзей и близких</p>
+  </div>
+
+  <div class="card">
+    <h3>💘 Для неё</h3>
+    <p>Красиво и со вкусом</p>
+  </div>
+
+  <div class="card">
+    <h3>🧔 Для него</h3>
+    <p>Практично и оригинально</p>
+  </div>
+</section>
+
+<section class="form">
+  <h2>🎁 Подобрать подарок</h2>
+
+  <p>Заполни короткий опрос — мы подберём идею подарка</p>
+
+  <a class="form-btn"
+     href="https://docs.google.com/forms/d/e/1FAIpQLSe-I-pZYuh08hGVgXLrBUd2FnCzA7Yg3wotW75szbZPFKWG0A/viewform?usp=publish-editor"
+     target="_blank">
+     Перейти к опросу
+  </a>
+
+  <p class="note">
+    Опрос открывается в Google Forms. Данные обрабатываются Google.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 PodarkiNeObody {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff7f0;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #ffb703;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.form {
+  background: #fefefe;
+  padding: 30px;
+  text-align: center;
+}
+
+.form input {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+}
+
+.form button {
+  padding: 10px 20px;
+  background: #fb8500;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.note {
+  font-size: 12px;
+  color: #777;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #eee;
+}
